@@ -1,7 +1,15 @@
 name: Verify repository
 on:
   push:
+    paths: &verification_paths
+      - '.gitattributes'
+      - 'requirements.txt'
+      - 'verification/**'
+      - 'scripts/reproduce.py'
+      - 'scripts/test_replay_safety.py'
+      - 'scripts/verify_repository.py'
   pull_request:
+    paths: *verification_paths
   workflow_dispatch:
 permissions:
   contents: read

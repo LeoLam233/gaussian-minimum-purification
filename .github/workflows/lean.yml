@@ -1,7 +1,18 @@
 name: Lean formalization
 on:
   push:
+    paths: &verification_paths
+      - '.gitattributes'
+      - 'formalization/**'
+      - 'provenance/LEAN_FORMALIZATION_SOURCE.json'
+      - 'scripts/lean_ci.py'
+      - 'scripts/test_lean_gates.py'
+      - 'scripts/verify_lean_source.py'
+      - 'scripts/verify_repository.py'
+      - 'scripts/verify_formalization_appendix.py'
+      - 'docs/formalization-appendix/**'
   pull_request:
+    paths: *verification_paths
   workflow_dispatch:
 permissions:
   contents: read
