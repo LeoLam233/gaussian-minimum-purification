@@ -3,7 +3,7 @@
   "files": [
     {
       "repository_path": "paper/manuscript.pdf",
-      "distributed_sha256": "d9722a7a32f8dcef0a872d106fad84267bfe923ee8239287419a0315d00159b2",
+      "distributed_sha256": "5651b482f556ffbf469382ae90ba648176fa8bedec0d77f63da6f2451e49b42b",
       "source_sha256": "956a7cc584855815915c3db3e223ac0670e6724058b64f6dcec9b679611887bc",
       "source_archive_chain": [
         {
@@ -12,11 +12,11 @@
         }
       ],
       "source_member": "Gaussian_MinPur_v0.1/paper/manuscript.pdf",
-      "transformation": "Further v0.1.1 editorial attribution/date revision and Tectonic 0.17.0 PDF rebuild; the theorem and proof argument remain unchanged from v0.1. See provenance/V0_1_1_EDITORIAL.json. 2026-10-04 bibliography/ORCID maintenance; theorem and proof unchanged. See provenance/BIBLIOGRAPHY_ORCID_2026-10-04.json."
+      "transformation": "Further v0.1.1 editorial attribution/date revision and Tectonic 0.17.0 PDF rebuild; the theorem and proof argument remain unchanged from v0.1. See provenance/V0_1_1_EDITORIAL.json. 2026-10-04 bibliography/ORCID maintenance; theorem and proof unchanged. See provenance/BIBLIOGRAPHY_ORCID_2026-10-04.json. Current main also completes the generative AI declaration."
     },
     {
       "repository_path": "paper/manuscript.tex",
-      "distributed_sha256": "f77e3b1cdec5d8f16dfe64ddaf9f7ac1ece51b629b14c5e7b837ae77a7597238",
+      "distributed_sha256": "f9e027d98c7046135b0a6fbc3ccdafd394d9486f543113459751985389478daa",
       "source_sha256": "40f022a8d08801d7e1e09c0802cb5b4b2c2f2d1b964a8392f748c586620501ba",
       "source_archive_chain": [
         {
@@ -25,7 +25,7 @@
         }
       ],
       "source_member": "Gaussian_MinPur_v0.1/paper/manuscript.tex",
-      "transformation": "Further v0.1.1 editorial attribution/date revision and Tectonic 0.17.0 PDF rebuild; the theorem and proof argument remain unchanged from v0.1. See provenance/V0_1_1_EDITORIAL.json. 2026-10-04 bibliography/ORCID maintenance; theorem and proof unchanged. See provenance/BIBLIOGRAPHY_ORCID_2026-10-04.json."
+      "transformation": "Further v0.1.1 editorial attribution/date revision and Tectonic 0.17.0 PDF rebuild; the theorem and proof argument remain unchanged from v0.1. See provenance/V0_1_1_EDITORIAL.json. 2026-10-04 bibliography/ORCID maintenance; theorem and proof unchanged. See provenance/BIBLIOGRAPHY_ORCID_2026-10-04.json. Current main also completes the generative AI declaration."
     },
     {
       "repository_path": "verification/original/verify_polar_compression.py",
@@ -635,7 +635,7 @@
     },
     {
       "repository_path": "RELEASE_METADATA.json",
-      "distributed_sha256": "1411955d82ee533a70603b5a38e53591275b8996b44f366ff61a9637f1e9405d",
+      "distributed_sha256": "28ec0d9de0dd1b263d303b25a361cd348910b95a2d294aa7a0d9c38f45b903b6",
       "source_sha256": "bfa6060363bcb9ea0fffd353429593b1bfbd629eef24271a69622005c2553884",
       "source_archive_chain": [],
       "source_member": "RELEASE_METADATA.json",

@@ -7,8 +7,8 @@
   "repository_name": "gaussian-minimum-purification",
   "manuscript_pages": 11,
   "manuscript_sha256": {
-    "paper/manuscript.pdf": "d9722a7a32f8dcef0a872d106fad84267bfe923ee8239287419a0315d00159b2",
-    "paper/manuscript.tex": "f77e3b1cdec5d8f16dfe64ddaf9f7ac1ece51b629b14c5e7b837ae77a7597238"
+    "paper/manuscript.pdf": "5651b482f556ffbf469382ae90ba648176fa8bedec0d77f63da6f2451e49b42b",
+    "paper/manuscript.tex": "f9e027d98c7046135b0a6fbc3ccdafd394d9486f543113459751985389478daa"
   },
   "private_freeze_archive_sha256": "1610956a15654942ef7fa7db0f737e4345a353b50ff37faff8864b27fadd33b0",
   "code_license": "MIT",
